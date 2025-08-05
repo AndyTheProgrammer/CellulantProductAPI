@@ -1,0 +1,36 @@
+server:
+  port: 3211
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/productdb
+    username: root
+    password: Willie#2045@1998
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  redis:
+    host: localhost
+    port: 6379
+
+  cache:
+    type: redis
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: cellulant
+    password: test
+
+#    logging:
+#      pattern:
+#        level: "%5p [${spring.application.name:},%X{traceId},%X{spanId}]"
+#      file:
+#        name: C:/Users/Wilson/Documents/cellulantTest.log
+#      level:
+#        root: INFO
+#        com.product.api: DEBUG
